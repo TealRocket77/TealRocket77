@@ -1,16 +1,13 @@
-## Hi there 👋
+# Good morning, I'm TealRocket77 🎨
 
-<!--
-**TealRocket77/TealRocket77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · native Latvian, learning Hebrew
 
-Here are some ideas to get you started:
+### Beyond code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Enjoys coffee and woodworking
+- Will happily debate editor themes
+
+### Who am I
+
+- 🔭 Currently building a tool that scratches my own itch
+- ⚡ Enjoys open source
